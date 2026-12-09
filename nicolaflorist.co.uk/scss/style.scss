@@ -1,0 +1,1015 @@
+@charset "utf-8";
+/* CSS Document */
+@font-face {
+	font-family: 'roboto-bold-webfont';
+	src: url("../fonts/roboto-bold-webfont.eot");
+	src: url("../fonts/roboto-bold-webfont.eot?#iefix") format("embedded-opentype"), url("../fonts/roboto-bold-webfont.woff") format("woff"), url("../fonts/roboto-bold-webfont.ttf") format("truetype"), url("../fonts/roboto-bold-webfont.otf") format("opentype"), url("../fonts/roboto-bold-webfont.svg#roboto-bold-webfont") format("svg");
+	font-weight: 300;
+	font-style: normal;
+	font-stretch: normal;
+ unicode-range: U+0020-00FE;
+}
+
+@font-face {
+	font-family: 'roboto-light-webfont';
+	src: url("../fonts/roboto-light-webfont.eot");
+	src: url("../fonts/roboto-light-webfont.eot?#iefix") format("embedded-opentype"), url("../fonts/roboto-light-webfont.woff") format("woff"), url("../fonts/roboto-light-webfont.ttf") format("truetype"), url("../fonts/roboto-light-webfont.otf") format("opentype"), url("../fonts/roboto-light-webfont.svg#roboto-light-webfont") format("svg");
+	font-weight: 300;
+	font-style: normal;
+	font-stretch: normal;
+ unicode-range: U+0020-00FE;
+}
+@font-face {
+	font-family: 'roboto-medium-webfont';
+	src: url("../fonts/roboto-medium-webfont.eot");
+	src: url("../fonts/roboto-medium-webfont.eot?#iefix") format("embedded-opentype"), url("../fonts/roboto-medium-webfont.woff") format("woff"), url("../fonts/roboto-medium-webfont.ttf") format("truetype"), url("../fonts/roboto-medium-webfont.otf") format("opentype"), url("../fonts/roboto-medium-webfont.svg#roboto-medium-webfont") format("svg");
+	font-weight: 300;
+	font-style: normal;
+	font-stretch: normal;
+ unicode-range: U+0020-00FE;
+}
+@font-face {
+	font-family: 'roboto-regular-webfont';
+	src: url("../fonts/roboto-regular-webfont.eot");
+	src: url("../fonts/roboto-regular-webfont?#iefix") format("embedded-opentype"), url("../fonts/roboto-regular-webfont.woff") format("woff"), url("../fonts/roboto-regular-webfont.ttf") format("truetype"), url("../fonts/roboto-regular-webfont.otf") format("opentype"), url("../fonts/roboto-regular-webfont.svg#roboto-regular-webfont") format("svg");
+	font-weight: 300;
+	font-style: normal;
+	font-stretch: normal;
+ unicode-range: U+0020-00FE;
+}
+@import "bootstrap/mixins";
+@font-face {
+	font-family: 'lora-regular-webfont';
+	src: url("../fonts/lora-regular-webfont.eot");
+	src: url("../fonts/lora-regular-webfont?#iefix") format("embedded-opentype"), url("../fonts/lora-regular-webfont.woff") format("woff"), url("../fonts/lora-regular-webfont.ttf") format("truetype"), url("../fonts/lora-regular-webfont.otf") format("opentype"), url("../fonts/lora-regular-webfont.svg#lora-regular-webfont") format("svg");
+	font-weight: 300;
+	font-style: normal;
+	font-stretch: normal;
+ unicode-range: U+0020-00FE;
+}
+@font-face {
+	font-family: 'lora-bold-webfont';
+	src: url("../fonts/lora-bold-webfont.eot");
+	src: url("../fonts/lora-bold-webfont?#iefix") format("embedded-opentype"), url("../fonts/lora-bold-webfont.woff") format("woff"), url("../fonts/lora-bold-webfont.ttf") format("truetype"), url("../fonts/lora-bold-webfont.otf") format("opentype"), url("../fonts/lora-bold-webfont.svg#lora-bold-webfont") format("svg");
+	font-weight: 300;
+	font-style: normal;
+	font-stretch: normal;
+    unicode-range: U+0020-00FE;
+}
+ul, li, h1, h2, h3 { list-style:none;
+   margin: 0;
+  padding: 0;
+}
+a{	text-decoration: none;
+	&:hover{
+	text-decoration: none;
+	}
+}
+
+@mixin transition($transition) {
+    -moz-transition:    $transition;
+    -o-transition:      $transition;
+    -webkit-transition: $transition;
+    transition:         $transition;
+}//@include transition(background-color 1s .5s, color 2s);
+
+img { max-width: 100%;}
+select{
+	background: url(../images/select-icon.png) 95% center no-repeat;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+}
+a{ text-decoration: none;}
+
+$roboto-bold :'roboto-bold-webfont';
+$roboto-light :'roboto-light-webfont';
+$roboto-medium :'roboto-medium-webfont';
+$roboto-regular :'roboto-regular-webfont';
+$lora-regular :'lora-regular-webfont';
+$lora-bold :'lora-bold-webfont';
+
+$lightGreen:#86a51a;
+$whiteColour:#fff;
+$textColour:#545454;
+$blackColour:#000;
+$borderColour:#a6a6a6;
+$graybackground:#fbfafa;
+$borderColour:#afafaf;
+$formBg:#fafdfa;
+$btnGrayColor:#554b49;
+$redColour:#be1223;
+$greenColor :#5b8404;
+$greenBtn:#749d49;
+$graycolour:#ccc;
+$greenText:#86a51a;
+
+$paddingStyle:20px 0;
+$noextraSpace:0px;
+$withMargin: 10px 0;
+$standardsize:20px;
+$fullWidth:100%;
+
+
+h2{ margin-bottom: 20px;}
+h4 { color: $greenColor; margin: 0 0 10px; font-family: $roboto-regular; font-size: 16pt;}
+h5 { color: $greenColor; margin: 0 0 10px; font-family: $roboto-regular; font-size: 15pt;}
+
+
+.topHeader {
+    background: #575757 none repeat scroll 0 0;
+    color: $whiteColour;
+    border-bottom: 5px solid #ddf4ca;
+	position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 99999;
+	}
+.topHeader + .row {
+    margin-top: 45px;
+}
+.searchField {
+    background: #575757 none repeat scroll 0 0;
+    left: 0;
+    position: fixed;
+    top: 50px;
+    width: 100%;
+	display: none;
+	
+	.form-group {
+		float: right;
+		margin-bottom: 0;
+		padding: 5px 20px;
+		width: 500px;
+	}
+	.input-group-addon {padding: 0;
+		a{ color: $textColour; border: 0px !important;}
+	}
+}	
+.topMsg {
+    display: inline-block;
+    margin:13px 0;
+	}
+
+.Login {    
+    ul {
+    float: right;
+    }
+	
+    li{
+    float: left;
+    margin: 5px;
+    }
+	
+    li:not(:nth-child(1)) a{
+    border: 2px solid $whiteColour;
+	display:none;
+    }
+	
+    a {
+		float: left;
+    color: #fff;
+    margin:$noextraSpace;    
+    padding: 8px 12px;
+    }    
+}
+
+.fixed-header {
+    padding: $paddingStyle;
+	display: inline-block; 
+	width: $fullWidth;
+    .quote {
+        font-family: $lora-regular;
+        font-size: 27pt;
+        color:$lightGreen;
+        display: inline-block;
+        font-weight: bold;
+		margin: $noextraSpace;
+        text-shadow: 1px 2px 2px #818181;
+        text-align: center;
+        width:$fullWidth;
+		
+        span{
+            color: #437059;
+			}
+	}
+    
+    samp{
+		text-align: center;
+		font-family: $roboto-light;
+		width: $fullWidth;
+		display:inline-block;
+		font-size: 18px;
+		font-weight: bold;
+		padding: 6px 0;
+		}
+		
+    .callDetail {
+        float: right;
+        font-family: $roboto-light; 
+        text-align: right;
+        
+        li{
+			font-size: 12pt;
+			margin: 0 0 4px;
+			
+            a{
+				color:$textColour;
+			}
+        }
+		
+		i {
+		   margin-right: 10px;
+		   color: $blackColour;
+		   }         
+    }
+}
+.bannerEffect{background:rgba(255,255,255,0.6); float:left; padding:30px;  height: 600px;text-align: center;}
+.fl-img{ margin: 40px 0; border: 3px solid #cccac8;}
+.readmore {
+    background: #554b49 none repeat scroll 0 0;
+    color: #fff !important;
+    float: left;
+    font-size: 21px;
+    text-align: center;
+    text-transform: uppercase;
+    width: 250px;
+}
+.f-categories {
+   /* height: 470px;*/
+    overflow: hidden;
+    position: relative;
+	
+    img{
+		width:$fullWidth;
+		}
+	
+    span{
+		position: absolute;
+		bottom: $noextraSpace;
+		left: $noextraSpace;
+		width: $fullWidth;
+		padding: 5px 20px;
+		background: rgba(0,0,0,0.3);
+		color: $whiteColour;
+		font-family: $lora-regular;
+		font-size: 30pt;
+		text-shadow: 1px 1px 3px $blackColour;
+		}
+}
+
+.bg-body{
+	background: url(../images/bg.jpg) repeat;
+	//padding: $paddingStyle;
+	}
+$footerTextColour:#545454;
+
+footer{
+	margin: 30px 0 0 0;
+	background: url(../images/footerbg.jpg) repeat;
+	//padding: $paddingStyle;
+	
+	h3{
+		font-family: $lora-regular;
+		font-size: 18pt;
+		margin: $noextraSpace;
+	}
+	.facebook {
+		border-right: 1px solid #bfbfc1;
+		display: inline-block;
+		padding: 25px 0 20px 20px;
+		min-height: 166px;
+		text-align: left;
+		width: 49.77%; float: left;
+	}
+	.poweredBy{
+		display: inline-block;
+		padding: 25px 0 20px 10px;
+		min-height: 154px;
+		text-align: center;
+		width: 49.77%;
+		
+	}
+	.footerNav{
+		display: inline-block;
+		padding: 25px 0 20px 10px;
+		min-height: 350px;
+		
+		li{
+			display: inline-block;
+			width: $fullWidth;
+		}
+		a{
+			color: $footerTextColour;
+			font-family: $roboto-light;
+			font-size: 13pt;
+			&:hover{
+				color:$whiteColour;
+				text-decoration: none;
+			}
+		}
+		h3{ margin-bottom: $standardsize; }
+	}
+	.footerAdds{
+		padding: $paddingStyle;
+		border-top: 1px solid #bfbfc1;
+		li{ display: inline-block;
+		margin:0 20px;
+		width: auto;		
+		}		
+	}
+	img{
+		margin-top:$standardsize;
+	}
+	$f-footerBg:#575757;
+	
+	.f-footer{
+		font-family: $roboto-light ;
+		background:$f-footerBg;
+		color: $whiteColour;
+		font-size: 12pt;
+		padding:5px;		
+		text-align:center;
+		width:$fullWidth;
+		p{margin: 0 0 5px 0;}
+	}	
+}
+.banner{ overflow: hidden; margin: 0 0 30px 0;}
+footer .col-lg-6 {
+    padding: $noextraSpace;
+}
+
+.bg-body{
+		h1 {
+		display: inline-block;
+		position: relative;
+		text-align: center;
+		width: $fullWidth;
+		padding: $paddingStyle;
+		}
+
+		h1::before {
+		background:$borderColour;
+		content: "";
+		height: 1px;
+		left: -15px;
+		position: absolute;
+		top: 50%;
+		width: 35%;
+		}
+		
+		h1::after {
+		background: $borderColour;
+		content: "";
+		height: 1px;
+		right: -15px;
+		position: absolute;
+		top: 50%;
+		width: 35%;
+		}
+}
+
+.flow-cate{ background:$graybackground; text-align: center; padding: 40px; margin: 20px 0; margin:30px 5% 30px 0; @include border-radius(10px);width: 30%; float: left; @include transition(0.5s);
+	a span {		
+		float: left;
+		text-align: center;
+		width: $fullWidth;
+		margin-top: 20px;		
+		color:$blackColour;
+		font-family: $roboto-regular;
+		font-size: 22pt;		
+	}
+	&:nth-child(3n){ margin-right: 0px;}
+	&:hover{ box-shadow: 0px 0px 3px $blackColour; @include transition(0.5s);}
+}
+
+
+$fullwidth:$fullWidth;
+.img-full-width img {width: $fullwidth;}
+.right-side p{ margin: $paddingStyle;}
+
+.reviewEffect{ box-shadow: inset 0px 0px 5px $blackColour;}
+.billingInformation{
+	background: $graybackground;
+	border: 1px solid $borderColour;
+	float: left;
+	margin-bottom: $standardsize;
+	padding: $standardsize;
+	width: $fullWidth;
+	position: relative;
+		span {
+		float: right;
+		}
+		
+		li {
+			display: inline-block;
+			margin:7px  3% 7px 0;
+			width: 30%;
+		}
+	
+}
+
+
+.reviewDetail{
+	background: $formBg;
+	border: 1px solid #d7d7d7;
+	float: left;
+	padding: 20px 20px 0;
+	position: relative;
+	margin-bottom: $standardsize;
+	@include transition(0.5s);
+	width:$fullWidth;
+	&:hover{ box-shadow: 0px 0px 3px $blackColour; @include transition(0.5s);}
+	.flowerRevDetail{
+		float: left;
+		width:$fullWidth;
+		margin-bottom:$standardsize;
+		aside {
+			float: left;
+			height: 220px;
+			overflow: hidden;
+			width: 25%;
+		}
+		section {
+			float: right;
+			width: 73%;
+		}
+		li {
+			border-bottom: 1px solid $graycolour;
+			float: left;
+			padding: 20px 3px;
+			width: 50%;
+		}
+		li:nth-child(2n+1) {
+			padding-right: 4%;
+		}
+		li:nth-child(2n+2) {
+			padding-left: 4%;
+		}
+		span {
+			float: right;
+		}
+	}
+}
+.btn-col{
+	background: $btnGrayColor;
+	color:$whiteColour;
+	margin:$paddingStyle;
+	@include transition(0.5s);
+	
+	&:hover{ background:$lightGreen; color:$whiteColour;  @include transition(0.5s);}
+}
+
+.btn-col2{
+	background: $greenBtn;
+	color:$whiteColour;
+	margin:$paddingStyle;
+	@include transition(0.5s);
+	
+	&:hover{ background:$lightGreen; color:$whiteColour;  @include transition(0.5s);}
+}
+.btnDirectionLeft{ float: left;}
+.btnDirection{ float: right;}
+.closeBtn{background: url(../images/close.png) no-repeat; height: 15px; width: 15px; top: 10px; right:10px; position: absolute;}
+.editBtn{ background: url(../images/edit.png) no-repeat; height: 23px; width: 28px; top: 10px; right:10px; position: absolute;}
+
+.requiredText {
+    position: absolute;
+    right: $standardsize;
+    top: $standardsize;
+	span{ color: $redColour; margin-right: 5px;}
+}
+.form-group{ position: relative;}
+
+#delivery_date + i {
+    position: absolute;
+    right: 13px;
+    top: 39px;
+}
+
+.formStructure{
+	.form-group {
+		float: left;
+		margin:0 1%;
+		padding: 10px 0;
+		width: 18%;
+	}
+	.form-group{
+		span{
+			color: $redColour; margin-right: 5px;
+		}
+	}
+	p{width:$fullWidth; float: left; margin-bottom:$standardsize; }
+}
+.billingInformaion {
+    border: 1px solid $graycolour;
+    padding: 20px;
+	float: left;
+	width: $fullWidth;
+	margin-bottom: $standardsize; @include transition(0.5s);
+	
+	input[type="text"], input[type="password"], select, textarea{ background-color: #f8f7f7;}
+	
+	&:hover{ box-shadow: 0px 0px 3px $blackColour; @include transition(0.5s);}
+}
+.checkoutSummary{ margin-bottom:$standardsize;
+		float: left;
+		margin-bottom: 20px;
+		width: $fullWidth;
+		
+	figure {
+		float: left;
+		height: 210px;
+		overflow: hidden;
+		width: 20%;
+	}
+	.checkoutDetail{ background: $graybackground;}
+}
+
+.checkoutDetail {
+    border: 1px solid #d7d7d7;
+    float: right;
+    width: 78%;
+	padding:$standardsize;
+	
+	.productAndGift {
+		border: medium none;
+		font-size: 14pt;
+		
+		span {
+			font-family: $roboto-regular;
+			float: right;
+		}
+		&:nth-child(2n+1){ padding-right: 20px;}
+		&:nth-child(2n+2){ padding-left: 20px;}
+	}
+	.productAndGift {
+		border: medium none;
+		float: left;
+		font-size: 13pt;
+		width: 50%;
+		
+		.productSec{ margin-bottom: 10px;
+			&:nth-child(n+2) {
+				border-top: 1px solid $graycolour;
+				padding-top: 10px;
+			}
+		}
+		.giftSec{ margin-bottom: 10px;		
+			&:nth-child(n+2) {
+				border-top: 1px solid $graycolour;
+				padding-top: 10px;
+			}
+		}
+	}	
+}
+
+.rgularColour { font-family: $roboto-regular;
+    margin: 10px 0;
+    padding-left: 20px;
+	position: relative;
+	font-size: 13pt;
+	
+	&:before {
+    background: #f49ac1;
+    border-radius:$fullWidth;
+    content: "";
+    height: 9px;
+	left: 0px;
+	position: absolute;
+	top: 9px;
+    width: 9px;
+	}
+}
+.totalAmnt {
+    background:$whiteColour;
+    float: left;
+    padding: 5px 20px;
+    width: $fullWidth;
+	
+	strong {
+		float: right;
+	}
+}
+.dateAndCalander {
+    float: left;
+    margin-top: 15px;
+    width: $fullWidth;
+	.dates {
+		float: left;
+	}
+	.calander {
+		float: right;
+		a{ color: #545454;}
+	}
+}
+.billingform {
+    float: left;
+    width: $fullWidth;
+	
+	span{color: $redColour; margin-right: 5px;}
+
+	.billInformation {
+		 float: left;
+		padding-right: 3%;
+		width: 63%;
+		position: relative;
+		.form-group {
+			float: left;
+			margin-right: 2.3%;
+			width: 31%;
+		}
+		
+		&:after {
+		background: rgba(0, 0, 0, 0) linear-gradient(#fff, #aaabaa, #fff) repeat scroll 0 0;
+		content: "";
+		height: 100%;
+		right: 0;
+		position: absolute;
+		top: 0;
+		width: 2px;
+		}
+	}
+	.form-group {
+		strong {
+			float: left;
+			line-height: 24px;
+			width: 100%;
+		}
+	}
+	.cardMassages{
+		 float: right;
+		padding-left:4.4%;
+		position: relative;
+		width: 37%;			
+	}
+}
+
+.bridal-cat {
+    background:$graybackground;	
+    padding:$standardsize;
+	margin-bottom: $standardsize + 10px;
+	@include border-radius(10px);
+	@include transition(0.5s);
+	
+	h3{
+		font-family: $roboto-regular ;
+		color: #dd517e;
+		font-size: 17pt;
+		margin: 10px 0;
+		text-align: center;
+	}
+	a{
+		color: #2b2a2a;
+		span{
+			display: inline-block;
+			text-align: center;
+			width: $fullWidth;
+		}
+	}
+	&:hover{box-shadow: 0px 0px 3px $blackColour; @include transition(0.5s);}
+}
+
+.cardImg{
+	position: absolute;
+    right: $standardsize;
+    top: 0;
+}
+.heading3{ font-size: 16pt; margin-bottom: $standardsize;}
+.Item-Select{
+	background-color:  $whiteColour;
+	background-position: 84% center;
+	border: 1px solid $graycolour;
+	margin-left: $standardsize;
+	padding: 5px;
+	width:55px;
+}
+
+.cartDetail{
+	float: left;
+	width: $fullWidth;
+	font-family: $roboto-regular;
+	position: relative;
+	@include transition(0.5s);
+	.cartImg {
+		float: left;
+		height: 268px;
+		overflow: hidden;
+		width: 25%;
+		
+		img{ max-width: $fullWidth;}
+	}
+	.cartList {
+		float: left;
+		width: 48%;
+		
+		&:nth-child(2n){ float: right;}
+		.changeFormat {
+			color: #1c1c1c;
+		}	
+		h3{ color: #dd517e;  font-size: 15pt;}
+		.Item-name{
+			 float: left;
+			 width: $fullWidth;
+			
+			li {
+				border-bottom: 1px solid #e2e2e2;	
+				float: left;
+				 padding: 12px 0;
+				width: 100%;
+				
+				&:last-child{ border: 0px;   padding-bottom: 0;}
+				span {float: right;}
+			}
+			
+			select { @extend .Item-Select;}			
+		}
+		samp {
+			color: #535353;
+			font-size: 11pt;
+		}
+		button{ margin: 0px;}
+	}
+	&:hover{ box-shadow: 0px 0px 3px $blackColour; @include transition(0.5s);}
+}
+.billDetail > strong {
+    float: right;
+}
+.allDetail{ float: left; width: 100%;}
+.price {
+    color: #3e6719;
+    float: left;
+    font-size: 44pt;
+    width: 40%;
+}
+
+.flowerQyt{
+	float: left;
+    margin: $standardsize 0 0;
+    width: 30%;
+	select{@extend .Item-Select;}
+}
+.flowerSize {
+    float: left;	
+    width: $fullWidth;
+	margin: $standardsize 0;
+}
+.item {
+    float: left;
+    width:$fullWidth;
+}
+
+button, .fl-size {
+    background: $formBg;
+    border: 1px solid $graycolour;
+	color: $textColour;
+    padding: 5px $standardsize;
+	margin-right: 5px;
+	@include transition(0.5s);
+	
+	&:hover{ background:  #ddf3cc; @include transition(0.5s);}
+}
+
+.shareLinks {
+	position: relative;
+	float: left;
+    position: relative;
+	width: 30%;
+	 margin: $standardsize 0 0;
+	a {
+		background: $formBg;
+		border: 1px solid $graycolour;
+		color: $textColour;
+		float: right;
+		padding: 5px 10px;
+	}
+
+	i {
+		color: $blackColour;
+		margin-right: 10px;
+	}
+	ul {
+		background: #DEF3CE;
+		border: 1px solid $graycolour;
+		position: absolute;
+		right: 0;
+		top: 34px;
+		display: none;
+		
+		li {
+			border-bottom: 1px solid $graycolour;
+			padding: 5px 10px;
+		}
+	}
+}
+.aboutSec {
+    display: flex;
+	margin-bottom: 20px;
+	
+	&:nth-child(2n+2) {
+		flex-direction: row-reverse;
+		.aboutImg {
+			margin-right: 2%;
+		}
+	}
+	&:nth-child(2n+1) aside {
+		margin-left: 2%;
+	}
+		
+	.aboutImg {
+		float: left;
+		width: 30%;
+	}
+	.aboutContent {
+		float: left;
+		width: 68%;
+			ul{column-count: 2; -moz-column-count: 2; -webkit-column-count: 2;
+				li{ margin: 10px 0;}
+			}
+	}
+	
+}
+.bot-msg{ color: $greenText; font-size: 16pt; margin: 10px 0;}
+
+.ac-detail {
+    border: 1px solid $graycolour;
+    color: $greenText;
+    font-size: 16pt;
+    padding: 11px 30px;
+}
+.sec-login { float: left;
+    margin: 35px 0;
+    width: $fullWidth;
+	strong {
+		float: left;
+		margin: 10px 0;
+		width: $fullWidth;
+	}
+	.form-group {
+		float: left;
+		margin: 10px 0;
+		width: $fullWidth;	
+		input {
+		   margin-right: 10px;
+		   background: #FBFAFA;
+	   }
+	   
+	}
+	
+}
+.shopNow{
+	span{ color: $redColour; margin-right:5px; }
+	
+}
+.lg-form{ 
+	padding-left: 10%;
+    position: relative;
+	.form-group {
+	    width: 48.5%;
+	}
+	.pwdSec {
+		margin-left: 3%;
+	}
+	&:after {
+		background: rgba(0, 0, 0, 0) linear-gradient(#fff, #545454, #fff) repeat scroll 0 0;
+		content: "";
+		height: $fullWidth;
+		left: 5%;
+		position: absolute;
+		top: 0;
+		width: 1px;
+	}
+	.pwdLink {
+		clear: both;
+		color: $textColour;
+		float: right;
+		text-align: right;
+	}
+}
+
+.BannerBox {
+	width: $fullWidth;
+	height: 350px;
+	background: #444;
+	margin: 0 auto $standardsize;
+	
+	img.wide {
+		max-width: $fullWidth;
+		max-height: $fullWidth;
+		height: $fullWidth;
+		width: $fullWidth;
+	}
+	img.tall {
+		max-width: $fullWidth;
+		max-height: $fullWidth;
+		height:$fullWidth;
+		width: $fullWidth;
+	}
+	img {
+		object-fit: cover;
+	}
+}
+.contDetail {
+	li {
+		float: left;
+		margin: 10px 0;
+		width: 100%;
+	}
+	i {
+		font-size: $standardsize;
+		margin-right: 10px;
+	}
+	address{
+	span {
+		float: left;
+		font-size: 14px;
+		margin: 5px 0 0 30px;
+		width: $fullWidth;
+	}
+	}
+}
+.gallery {
+    margin-bottom: 30px;
+}
+
+iframe{ width: $fullWidth; margin: $standardsize 0;}
+.feedback{ background: url(../images/newsletter.jpg) no-repeat center center;height: 350px;
+    width:$fullWidth;}
+.feedbackLists {
+    float: right;
+    margin: 60px;
+    width: 800px;
+}
+
+.feedback {
+	h4 {
+		color: #cd58bc;
+		font-size: 21pt;
+		margin-bottom: $standardsize;
+	}
+	
+	.lSAction {
+		display: none !important;
+	}
+}
+
+.feedback
+
+blockquote{
+	border-left: 0 solid #eeeeee !important;
+    font-size: 16px;
+    font-style: italic;
+    font-weight: bold;
+    position: relative;
+
+	&:before {
+		color: black;
+		content: "\"";
+		font-size:35px;
+		left: -15px;
+		position: absolute;
+		top: -$standardsize;
+	}
+	&:after {
+		color: black;
+		content: "\"";
+		font-size: 35px;
+		right: -8px;
+		position: absolute;
+		bottom: -$standardsize;
+	}
+}
+.billDetail {
+    border: 1px solid #ccc;
+    float: left;
+    padding: $standardsize;
+    width:$fullWidth;
+	
+	.sec-1 {
+		float: left;
+		width: 30%;
+		
+		label {
+			color: $greenText;
+		}
+	}
+	.sec-2 {
+		float: right;
+		width: 35%;
+		li {
+			margin-bottom: 17px; font-family: $roboto-regular;
+		}
+		span {
+			float: right;
+		}
+	}
+}
+.active-class{background: #ddf3cc none repeat scroll 0 0;}
+
+.sameField {
+    float: left;
+    margin: 10px 0;
+    width: 100%;
+	
+	input[type="checkbox"]{ margin-right: 5px;}
+}

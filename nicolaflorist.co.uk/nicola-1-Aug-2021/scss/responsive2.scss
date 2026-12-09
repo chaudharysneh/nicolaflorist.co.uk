@@ -1,0 +1,6 @@
+$width-name: min-device-width;
+$target-width: 320px;
+
+@media screen and ($width-name : $target-width) {
+  background: red;
+}

@@ -1,0 +1,6 @@
+{
+    "require": {
+        "stripe/stripe-php": "^7.80",
+        "foroco/php-browser-detection": "^2.2"
+    }
+}
